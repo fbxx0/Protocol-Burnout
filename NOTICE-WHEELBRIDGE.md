@@ -1,0 +1,26 @@
+# Protocol: Burnout 0.6 attribution
+
+Based on gta6-wheel by kipavy and WheelBridge 0.8.0-beta by maruyamajin.
+Modifications by FBX. GPL-3.0-or-later; corresponding source is supplied separately.
+The original component notices follow.
+
+This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations that made Protocol: Burnout possible.
+
+# Notices
+
+Wheel Bridge is licensed under the GNU General Public License, version 3 or later (see LICENSE).
+
+## Credits
+
+- **Manual 6** by jackonick ([github.com/jackonick/Manual-6](https://github.com/jackonick/Manual-6), GPL-3.0-or-later): the facts about GTA VI build 1.0.2.1's gearbox used by the manual gearbox (function address, arguments, gearbox fields, drive states, native ids) come from its SPEC.md, and the entry-hook and return-stub approach follows its design. No game code is included; only addresses and offsets.
+- **ViceHook** ([github.com/0x000NULL/vicehook](https://github.com/0x000NULL/vicehook), MIT): the plugin API (scripts, natives, overlay drawing, keyboard) and native ids from its SDK headers.
+- **VODKA** ([github.com/skuza-oss/vodka](https://github.com/skuza-oss/vodka)): the layer this plugin runs in; its SDL3 gamepad input made the virtual gamepad approach possible.
+- **SDL** ([libsdl.org](https://libsdl.org), zlib license): the virtual joystick ABI declared in the source follows SDL 3.2's public headers. SDL itself is not included.
+
+- **Monocoque** by Spacefreak18 ([github.com/Spacefreak18/monocoque](https://github.com/Spacefreak18/monocoque), GPL-3.0) and **Boxflat** by Lawstorant ([github.com/Lawstorant/boxflat](https://github.com/Lawstorant/boxflat), GPL-3.0): the MOZA serial protocol facts used for the RPM LEDs (message layout, checksum, LED bits).
+- **Fredoka** font (The Fredoka Project Authors, SIL Open Font License 1.1, `tools/fonts/Fredoka-OFL.txt`): used for the speedometer skins' text and numbers. The skins contain images rendered from it; the font file is in `tools/fonts`.
+- **Montserrat** font (The Montserrat Project Authors, SIL Open Font License 1.1, `tools/fonts/Montserrat-OFL.txt`): used for the Racing menu theme. The menu contains images rendered from it; the font file is in `tools/fonts`.
+
+## Trademarks
+
+GTA, Grand Theft Auto and Rockstar Games are trademarks of Take-Two Interactive Software. MOZA, Logitech, Thrustmaster, Fanatec and the product names mentioned are trademarks of their owners. This project is not affiliated with or endorsed by any of them.

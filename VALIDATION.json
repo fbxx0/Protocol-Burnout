@@ -1,0 +1,127 @@
+{
+  "name": "Protocol: Burnout - FFB Wheel Control",
+  "version": "0.6",
+  "binary": "ProtocolBurnout.dll",
+  "sha256": "cad23069f51279658950ec6d115e83bde0c0922d1b7ac965775000d4fda165df",
+  "tests": {
+    "port": 122,
+    "core": 448,
+    "game": 287
+  },
+  "hidden_window_preview_tests": 2,
+  "native_renderer_checks": {
+    "resolutions": [
+      "1280x720",
+      "1920x1080"
+    ],
+    "sizes_percent": [
+      100,
+      120,
+      140
+    ],
+    "transparency_percent": [
+      0,
+      50,
+      100
+    ],
+    "all_panels_inside_client": true,
+    "background_alpha_verified": true
+  },
+  "installed_dll_hash_verified": true,
+  "created_utc": "2026-12-22T13:52:38.038689+00:00",
+  "menu_key": "F9",
+  "menu_pad_shortcut": "RB/R1 + D-pad Down",
+  "first_run": {
+    "devices_and_controls_unassigned": true,
+    "automatic_assignment_page": true,
+    "input_and_ffb_disabled_until_configured": true,
+    "existing_config_preserved": true
+  },
+  "road_profiles": [
+    "Light",
+    "Moderate",
+    "Heavy",
+    "Strong",
+    "Maximum"
+  ],
+  "new_install_road_profile": "Moderate",
+  "interface": {
+    "default_size": "Medium",
+    "sizes_percent": [
+      100,
+      120,
+      140
+    ],
+    "transparency_range": [
+      0,
+      100
+    ],
+    "transparency_step": 10,
+    "default_transparency": 50,
+    "transparency_scope": "driving HUD only; menu opaque",
+    "advanced_groups_folded": true,
+    "binding_categories": true
+  },
+  "controller_input": {
+    "API": "DirectInput8",
+    "axis_count": 8,
+    "button_count": 128,
+    "POV_count": 4,
+    "per_function_instances": true,
+    "physical_unknown_controller_validation": false
+  },
+  "publication_defaults": {
+    "FBX_saved_tuning": true,
+    "user_devices_axes_and_actions_unassigned": true,
+    "engine_start_button_only": true,
+    "tiny_FBX_menu_signature": true
+  },
+  "shared_menu_geometry": {
+    "reference_resolution": "1920x1080",
+    "origin": [
+      40,
+      40
+    ],
+    "panel_size": [
+      570,
+      680
+    ],
+    "camera_follows_protocol_size": true,
+    "long_protocol_lists_scroll": true
+  },
+  "steering_weight_profiles": [
+    "1 - Light",
+    "2 - Moderate",
+    "3 - Heavy",
+    "4 - Strong",
+    "5 - Maximum"
+  ],
+  "fixed_master_independent_of_weight_and_road": true,
+  "road_profile_button_default": "unassigned",
+  "native_braking": {
+    "frame_scoped": true,
+    "build_guarded": true,
+    "stop_handbrake_workaround_removed": true,
+    "neutral_clutch_no_freewheel_throttle": true,
+    "neutral_clutch_brake_solver_bypass": true,
+    "gate_mode": "skip wheel-brake torque pass only with pedals released",
+    "activation_counters": true,
+    "brake_gate_rva": "0x5192738",
+    "engine_throttle_unchanged": true,
+    "live_drive_validation": false
+  },
+  "latest_corrections": {
+    "smooth_manual_launch_default": true,
+    "windows": "individual open/close commands",
+    "engine": "actual running/cranking state and explicit start request",
+    "PRND_throttle_start": "N/P unless button-only enabled",
+    "live_game_validation": false
+  },
+  "ffb_continuity": {
+    "dynamics_hold_ms": 750,
+    "wheel_input_remains_live": true,
+    "prior_user_drive_confirmation": true
+  },
+  "installer_upgrade_preservation": "passed; existing settings and calibration preserved",
+  "installer_fresh_config_and_rollback": "passed; blank template, setup disabled, complete rollback"
+}
