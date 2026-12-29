@@ -3,7 +3,7 @@
 
 Wheel control, force feedback, camera tools and adjustable mirrors in one standalone plugin.
 
-[Download the latest release](https://github.com/fbxx0/Protocol-Burnout/releases/latest). Use the release assets rather than the legacy files in the repository root.
+[Download the latest release](https://github.com/fbxx0/Protocol-Burnout/releases/latest). Runtime packages and corresponding source are available under Releases.
 
 ![Interface](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview.png)
 
