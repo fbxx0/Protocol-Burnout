@@ -1,4 +1,4 @@
-# Protocol: Burnout 0.8
+# Protocol: Burnout 0.8.1
 ### FFB Wheel Control
 
 Wheel control, force feedback, camera tools and adjustable mirrors in one standalone plugin.
@@ -22,7 +22,7 @@ Wheel control, force feedback, camera tools and adjustable mirrors in one standa
 
 ## Installation
 
-1. Download **Protocol-Burnout-0.8.zip** from Releases. Close the game and launcher.
+1. Download **Protocol-Burnout-0.8.1.zip** from Releases. Close the game and launcher.
 2. Copy **ProtocolBurnout.dll** into your launcher's **mods** folder, replacing the previous DLL.
 3. Keep your existing INI files and vehicle profiles. Defaults are created on a new installation.
 4. Disable separate Camera Tools and Better Car Mirrors DLLs; their features are integrated.
@@ -34,6 +34,8 @@ Assign steering, pedals and the buttons you use. Each axis has an Invert option.
 
 **Recommended GTA Steering Sensitivity: 4.** The mod does not change this game setting automatically.
 
+Menu background transparency is fixed at 10%; the transparency setting affects only the HUD. Status notifications are enabled by default for fresh configurations. Existing preferences are preserved.
+
 ## Compatibility
 
 Targets **game build 1.0.2.1 / Windows x64**. Developed and locally tested with Vodka Continued and MOZA hardware. TrackIR tracking has been confirmed in the integrated camera workflow. Other launchers require a compatible in-process DLL loader; universal launcher or hardware compatibility is not claimed. FFB depends on the device and driver.
@@ -42,7 +44,7 @@ Preview images use the actual UI renderer; they are not in-game screenshots.
 
 ## Source and credits
 
-Download **Protocol-Burnout-0.8-Source.zip** for the corresponding source. The automatic GitHub source archives reflect the repository tree and are not the complete release source package. See the included LICENSE and THIRD-PARTY-NOTICES.md for component licenses.
+Download **Protocol-Burnout-0.8.1-Source.zip** for the corresponding source. The automatic GitHub source archives reflect the repository tree and are not the complete release source package. See the included LICENSE and THIRD-PARTY-NOTICES.md for component licenses.
 
 This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**.
 
