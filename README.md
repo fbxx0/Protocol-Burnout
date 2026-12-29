@@ -1,128 +1,49 @@
-# Protocol: Burnout - FFB Wheel Control 0.6
+# Protocol: Burnout 0.8
+### FFB Wheel Control
 
-A wheel-control plugin for GTA VI running through Vodka. It combines the
-WheelBridge steering/tyre model with configurable controllers, MOZA Stalks,
-manual/sequential shifting and a realistic PRND automatic. No companion app or
-VISE dependency is required. Engine offsets target game build 1.0.2.1.
+Wheel control, force feedback, camera tools and adjustable mirrors in one standalone plugin.
 
-## Acknowledgements
+[Download the latest release](https://github.com/fbxx0/Protocol-Burnout/releases/latest). Use the release assets rather than the legacy files in the repository root.
 
-This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations that made Protocol: Burnout possible.
+![Interface](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview.png)
+
+![Digital HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview-HUD.png)
+
+## Features
+
+- DirectInput wheels, pedals, shifters and button boxes, separate device assignments and axis inversion.
+- Manual H-pattern, sequential and realistic PRND automatic transmission.
+- Eco, Comfort, Standard, Sport and Drift profiles, adjustable throttle response and Custom tuning.
+- Independent steering weight and road feel, five levels and advanced FFB settings.
+- Integrated head tracking, camera positioning, drift camera and Lock to Horizon.
+- Mirror angle, rotation and field-of-view adjustment, automatically saved per vehicle model.
+- Customizable digital HUD with optional speed, gear and light indicators.
+- Controller navigation, configurable menu shortcut, three user tuning slots and live input diagnostics.
 
 ## Installation
 
-1. Close the game and Vodka.
-2. Extract the package and run Install.cmd. The default destination is
-   E:\vodka-win64. For another installation, run:
-   powershell -ExecutionPolicy Bypass -File .\Install.ps1 -VodkaDir "YOUR VODKA FOLDER"
-3. Launch through Vodka. Menu: F9 or RB/R1 + D-pad Down on a gamepad.
+1. Download **Protocol-Burnout-0.8.zip** from Releases. Close the game and launcher.
+2. Copy **ProtocolBurnout.dll** into your launcher's **mods** folder, replacing the previous DLL.
+3. Keep your existing INI files and vehicle profiles. Defaults are created on a new installation.
+4. Disable separate Camera Tools and Better Car Mirrors DLLs; their features are integrated.
+5. Open the menu with **F9** or **RB/R1 + D-pad Down**. Configure devices in **Controls**.
 
-The installer backs up the old module and complete settings. Existing bindings,
-calibration and force settings are preserved. Avoid loading another wheel-control
-plugin alongside this one. Rollback.ps1 -BackupDir "BACKUP FOLDER" restores the
-previous installation; backups are under Vodka's FBX-backups folder.
+Manual installation only. No fixed installation path, installer, companion app or VISE dependency.
 
-## First-time setup
+Assign steering, pedals and the buttons you use. Each axis has an Invert option. Other assignments are optional. **Enable configured controls** and the configurable menu shortcut are in Controls. Choose the gearbox in **Transmission**.
 
-A new installation has NO preassigned devices, axes, gears or accessory buttons.
-The assignment page opens automatically on first focus. Steering and force output
-remain disabled until you finish setup. F9 and gamepad menu navigation work before
-hardware assignment; those are the built-in menu shortcuts.
+**Recommended GTA Steering Sensitivity: 4.** The mod does not change this game setting automatically.
 
-1. Assign Steering, Throttle and Brake; assign Clutch/Handbrake if used. Every axis
-   has its own Invert row. Release pedals before capture, then press fully and hold
-   briefly. Assign Steering first when choosing your main wheel/joystick.
-2. Open Transmission controls and assign the controls for your gearbox. In the
-   main Transmission tab choose Automatic, Sequential or H-pattern as appropriate.
-   PRND uses held P/R/D contacts; no held contact is N. Sequential needs both
-   paddles; H-pattern needs gear positions. Assign only the optional functions you use.
-3. Return to Controls & devices and switch Enable configured controls to On.
-   The option remains blocked until steering, throttle/brake and the selected
-   gearbox's required controls have been assigned.
+## Compatibility
 
-Standard DirectInput controllers can supply controls: wheels, pedals, joysticks,
-shifters and button boxes. Each function can remember a separate device instance,
-including identical products. Up to 8 axes, 128 buttons and 4 POV hats are read.
-FFB depends on the device and driver. Unknown hardware has not all been physically
-verified. New setups do not automatically forward a wheel POV into game actions.
+Targets **game build 1.0.2.1 / Windows x64**. Developed and locally tested with Vodka Continued and MOZA hardware. TrackIR tracking has been confirmed in the integrated camera workflow. Other launchers require a compatible in-process DLL loader; universal launcher or hardware compatibility is not claimed. FFB depends on the device and driver.
 
-## A simpler menu
+Preview images use the actual UI renderer; they are not in-game screenshots.
 
-Use arrows/D-pad, Enter/A to open or accept, Left/Right to adjust, and Esc/B to go
-back. [+] opens a group; [-] closes it. One group expands at a time; groups fold
-when the menu closes. Help appears only for the selected row. Game navigation
-buttons are masked while the menu is open.
+## Source and credits
 
-Force feedback basics:
-- Overall FFB strength: the master force limit.
-- Steering weight: 1 - Light / 2 - Moderate / 3 - Heavy / 4 - Strong / 5 - Maximum.
-- Road & suspension feel: Light / Moderate / Heavy / Strong / Maximum.
+Download **Protocol-Burnout-0.8-Source.zip** for the corresponding source. The automatic GitHub source archives reflect the repository tree and are not the complete release source package. See the included LICENSE and THIRD-PARTY-NOTICES.md for component licenses.
 
-Light gives softer, smoother bumps; Maximum gives the most road detail. The five
-levels change road-effect amplitude and smoothing, independently of steering
-weight. They change what you feel at the wheel, not the car's physical suspension.
-Moderate is the new-install road default. The release tuning matches FBX's saved
-configuration; new users must assign their own devices, axes and buttons. Advanced road tuning selects Custom while
-retaining the profile's values. Advanced steering forces, Advanced vehicle effects and Advanced road effects
-hold the detailed controls. Steering, Transmission, Driving assists, HUD & Display
-and Controls & devices also fold their less common settings into advanced groups.
+This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**.
 
-Assign controls keeps the main axes visible and groups the rest under:
-Transmission controls; Driving controls; Lights & indicators; Vehicle accessories;
-Mod controls. Windows, roof and engine use one toggle button each.
-Restore tab defaults affects only the current tab and preserves assignments.
-
-## HUD & Display
-
-Background transparency: 0% solid black to 100% clear, in 10-percentage-point steps.
-Text stays visible. Interface size: Small, Medium (+20%, default), Large (+40%).
-Transparency applies only to the status HUD; the plugin menu stays opaque black.
-Size applies to the menu and HUD. Camera Tools follows the same size preference.
-Both panels start 40 px from the upper-left corner and measure 570 x 680 px at
-1080p with Small selected. Long Protocol lists scroll within the fixed panel.
-Always show speed is optional; choose km/h or mph and whether the gear is shown.
-Temporary mode notices show only the setting that changed.
-
-The master FFB level is saved independently: steering-weight presets never change
-road, suspension, impact, engine or shift-effect strengths. All wheel haptic
-settings, including gear changes and engine stalls, are under Force feedback.
-Assign Controls > Mod controls > Road & suspension: next level to cycle the five
-road presets from a controller button (unassigned by default). Changing the level
-briefly displays only the new road profile.
-
-## Braking and manual coasting
-
-On the supported game build, brake input uses guarded, frame-scoped native brake
-commands instead of the former low-speed handbrake workaround. Partial braking
-is eased smoothly near a stop; a full pedal still requests full braking. Neutral
-and an open clutch bypass the native wheel-brake torque pass while neither
-brake nor handbrake is requested. Real braking resumes immediately on pedal input. This does not change engine throttle, vehicle velocity, gravity
-or physical brake input. The bypass is independent of the Freewheel option.
-Freewheel is restricted to
-an engaged gear. Hill rolling and stopping behavior require a live driving check.
-
-## Launch, windows and engine
-
-Smooth manual launch (Advanced clutch & gearbox) softens clutch engagement in
-first/reverse below 12 km/h; pressing the clutch still disconnects immediately.
-The window toggle sends individual open/close commands for the four standard
-side-window slots; unsupported or broken windows depend on the vehicle.
-The release defaults use button-only engine start: assign Engine: start / stop
-before driving. Engine buttons consult the actual running/cranking state and send an explicit
-start request. PRND N/P can start with throttle. Engine start: button only disables
-throttle-start, including the manual-stall restart shortcut. These corrections
-require an in-game check on the affected vehicles.
-
-## Validation and support
-
-The release includes source code, GPL licence/notices and native-renderer previews.
-Previews show actual UI rendering over reference backgrounds, not in-game captures.
-Automated validation covers configuration, folded navigation, input assignment,
-FFB continuity and rendering at 720p/1080p with all size/alpha choices. The prior
-FFB-continuity correction was confirmed by the user; new menu behavior and signal
-synchronization still need a live drive with this binary.
-
-If you enjoy the mod, you can support FBX: https://buymeacoffee.com/fbxx
-
-GPL-3.0-or-later. Based on gta6-wheel by kipavy and WheelBridge 0.8.0-beta by
-maruyamajin, with modifications by FBX. See LICENSE and NOTICE-WHEELBRIDGE.md.
+[Support FBX](https://buymeacoffee.com/fbxx)
