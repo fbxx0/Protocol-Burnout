@@ -1,85 +1,75 @@
-# Protocol: Burnout 0.9
-### FFB Wheel Control
+# DriVIng - Realistic Vehicle Control
 
-Wheel control, force feedback, camera tools and adjustable mirrors in one standalone plugin.
+![DriVIng logo](logo.png)
 
-[Download Protocol-Burnout-0.9.zip](https://github.com/fbxx0/Protocol-Burnout/releases/tag/0.9).
+**Protocol: Burnout is now DriVIng.** Version 1.0 introduces our new identity, revised vehicle controls and expanded driving assists.
 
-![Protocol: Burnout interface](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/Preview.png)
+[Download the public release](https://github.com/fbxx0/DriVIng-Realistic-Vehicle-Control/releases/latest) · [Support development](https://buymeacoffee.com/fbxx)
 
-## Features
+## Vehicle radar
 
-- DirectInput wheels, pedals, shifters and button boxes, with separate device assignments and axis inversion.
-- Manual H-pattern, sequential and realistic PRND automatic transmission.
-- Eco, Comfort, Standard, Sport and Drift profiles, plus adjustable throttle response and Custom tuning.
-- Independent steering weight and road feel, with five levels and advanced FFB settings.
-- Integrated head tracking, camera positioning, drift camera and Lock to Horizon.
-- Integrated mirror angle and rotation adjustment, saved automatically for each vehicle model.
-- Digital HUD with optional speed, gear and light indicators, selectable colors, independent HUD size and adjustable background transparency.
-- Controller navigation, configurable menu keyboard shortcut, three user tuning slots and live input diagnostics.
+![Vehicle radar](radar.png)
 
-## Installation and updates
+A compact view of nearby vehicles, with your vehicle highlighted and proximity colours for surrounding traffic. Choose a detection range from 2 to 7 metres, adjust size, position and transparency, and let the radar fade away when the area is clear.
 
-1. Close the game and launcher. Back up your existing mod DLL and settings.
-2. Copy **ProtocolBurnout.dll** into your launcher's **mods** folder, replacing the previous Protocol Burnout DLL.
-3. Keep your existing INI files and vehicle profiles. The plugin creates default settings on a new installation.
-4. Disable separate Camera Tools and Better Car Mirrors DLLs in the active mods folder; their features are integrated here.
-5. Start the game and open the menu with **F9** or **RB/R1 + D-pad Down**.
+## Parking assistance
 
-This release uses manual installation. There is no installer and no fixed installation path.
-VISE and a companion bridge application are not required.
+![Parking assistance](parking-sensors.png)
 
-## First setup
+Distance warnings around the HUD help with close manoeuvres. This preview shows a red warning at the front and left side. Detection sensitivity and parking sound are adjustable.
 
-Open **Controls**, assign your steering device/axis and then the pedals and buttons you use. Each axis has an Invert option. Other assignments are optional. **Enable configured controls** is at the bottom of Controls. Change the menu keyboard shortcut there if necessary.
+## Blind-spot monitoring
 
-Choose the gearbox in **Transmission**. PRND uses held P/R/D positions; no active position means Neutral. Configure engine-start and clutch options to suit your setup.
+![Blind-spot monitoring](blind-spot.png)
 
-**Recommended GTA Steering Sensitivity: 4.** The mod does not change this game setting automatically.
+A subtle warning glow at the screen corners alerts you to nearby traffic beside your vehicle. Adjust sensitivity and choose the warning placement. Parking sensors, radar and blind-spot detection treat a connected trailer as part of your vehicle.
 
-## Controls
+## Digital HUD
 
-- Up/Down or D-pad: select; Enter/A: confirm; Left/Right: adjust; Esc/B: back.
-- Tab or LB/RB: change tabs where available.
-- Camera Position: D-pad changes height and forward/back position; X/Y changes pitch. Hold Menu/Options to navigate the list.
-- Mirror adjustment: D-pad changes vertical/horizontal angle; X/Y changes rotation; LB/RB changes mirror; B returns.
+![Digital HUD](hud.png)
 
-## Interface and HUD
+A clearer day/night display with speed, gear and optional indicators for lights, engine condition, parking brake and neon lights. Adjust its appearance and position independently of the menu. Rev-limiter gear flashing and frame warning can be synchronised.
 
-The **Interface** category contains HUD, Parking, Blind spot and Interface tabs. Defaults are Pink, Small and 0% HUD background transparency, with status notifications on. Speed, gear and light indicators can be enabled independently. HUD positions are Bottom right, Bottom center and Custom X/Y. Menu size and position are separate from HUD settings.
+## Redesigned interface
 
-HUD day/night offers Automatic, Day and Night. Automatic follows game time (Day 06:00-19:59). Both themes have a separate LCD readout area; the active speed unit is highlighted. Mode notices use the same readout area without resizing the HUD. Engine-off readouts and units are dimmed. Rev-limit gear flashing and a synchronized frame warning are configurable. Menu background transparency stays at 10%; neither menu nor HUD uses background blur.
+![Driving Basic settings](interface.png)
 
-Parking sensors show nearby obstacles around the HUD at low speed, with optional distance-dependent audio. Top = front, bottom = rear, including the corners. The silent blind-spot monitor can warn on the HUD edges or lower screen corners. Both features can be disabled separately.
+A new logo, clearer navigation and a five-axis driving diagram. Vehicle-specific Default and saved Custom handling stay separate from Eco, Normal and Sport gearbox modes. English, German, Polish, Italian, Spanish and Czech are available.
 
-## Profiles, input and settings transfer
+## More improvements in 1.0
 
-Steering / Basic offers Eco, Comfort, Standard, Sport, Drift and Custom. Five-level controls cover throttle response, steering weight, high-speed resistance, road feel and vibration smoothing. The diagram reflects the selected settings. Custom tuning is remembered when switching to another profile.
+- Revised force feedback: steering resistance, self-alignment, throttle-load feedback, ABS feedback and adjustable road impacts.
+- Improved manual clutch operation and rev-matched clutchless shifting; revised automatic shifting and kickdown.
+- Truck retarder simulation: hold to activate, with five stages, strength adjustment and independent decrease/increase controller assignments. Uses wheel-brake pressure to imitate retarder behaviour.
+- Native first-person view/FOV controls and separately configurable left, right and rear look controls, with live angle previews.
+- Vehicle-specific mirror settings, initial alignment for unconfigured vehicles and optional reverse tilt.
+- Optional civilian traffic adjustments, queue patience, horns and ambient dialogue controls. Traffic intervention is disabled by default.
+- Dedicated aircraft axes/buttons, including independent rudder pedal assignments and two-axis DirectInput FFB.
+- Named preset slots and selective settings import/export, allowing controller bindings to be excluded.
+- Yellow dots mark new options and disappear after the first actual use/change in the public edition.
 
-Controls / Axes includes live clutch, brake, throttle, steering and controller-button feedback. Use Presets / Import / Export to transfer settings. Select which groups to import; device and button bindings are excluded by default. Camera and mirror profile imports take effect after restarting the game. Existing settings are backed up before import.
+*Images are UI illustrations, not in-game captures. Developer-only tuning is excluded from the public menu.*
 
-Mirrors can optionally tilt downward in reverse and return to the saved position. New vehicle models receive initial mirror angles; existing vehicle profiles are retained. Camera / Quick includes an optional cockpit driver-visibility setting.
+## Install or update
 
-## Compatibility
+1. Close the game and back up your existing mod DLL and settings.
+2. Copy `ProtocolBurnout.dll` from the public ZIP into your compatible loader’s active `mods` directory, replacing the previous Protocol Burnout / DriVIng DLL. Do not load duplicate copies. The filename remains compatible; the product is now DriVIng.
+3. Keep your existing INI files, calibration, bindings, camera/mirror profiles and presets. Explicit saved values override release defaults. The hardware-neutral Fresh-install-defaults INI is for a clean setup, not for overwriting your working configuration.
+4. Disable separate Camera Tools and Better Car Mirrors plugins where they duplicate integrated features.
+5. Open the menu with **F11**, or your existing assigned shortcut. Fresh controller shortcut: **RB/R1 + D-pad Down**. Assign your wheel, pedals, shifter and buttons in Controls, then enable configured controls. No companion bridge application or VISE runtime is required.
 
-Targets **game build 1.0.2.1, Windows x64**. Developed and locally tested with Vodka Continued, Tequila and MOZA hardware. Support includes the audited native renderer variant of build 1.0.2.1. TrackIR tracking has been confirmed in the integrated camera workflow. Other launchers require a compatible in-process DLL loader; universal launcher or hardware compatibility is not claimed. FFB depends on the device and driver.
+## Menu controls
 
-The interface and day/night screenshots were captured in-game. Parking and blind-spot option previews are produced by the actual UI renderer.
+Arrows / D-pad navigate; Left/Right adjust; Enter/A confirms; Esc/B returns; Tab or LB/RB changes tabs. Tap Y to reset the selected parameter; hold Y to request a confirmed tab reset. Camera and mirror controls are shown in their footer.
 
-## Credits and support
+## Compatibility and validation
 
-This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations that made Protocol: Burnout possible.
+Windows x64, audited game build 1.0.2.1, with a compatible in-process DLL loader. Tequila/Vodka were used during development; compatibility with every launcher or device is not claimed. MOZA AB6/AB9-specific aircraft validation remains pending; no tested SDK integration is claimed.
 
-See LICENSE and THIRD-PARTY-NOTICES.md for component credits and licenses. Download **Protocol-Burnout-0.9-Source.zip** from Releases for the corresponding source. GitHub’s automatic source archives reflect the repository tree and are not the complete release source package.
+The public edition hides Developer pages and their search results. The latest approved driving, FFB and clutch calibration becomes the release default; explicit existing settings still win. Personal hardware identifiers, calibration, bindings and per-vehicle camera/mirror profiles are not distributed. See the release package’s VALIDATION.md for tests and limitations. The newly compiled public binary has not received a new live driving test.
 
-If you enjoy the mod, you can support FBX: https://buymeacoffee.com/fbxx
+## Source and credits
 
-## Screenshots
+GPL-3.0-or-later. Download the matching **DriVIng-1.0-source.zip** release asset for the corresponding complete source, frozen defaults and build instructions. GitHub’s automatically generated Source code archives contain only this presentation repository.
 
-![Daytime HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/HUD-Day.png)
-
-![Nighttime HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/HUD-Night.png)
-
-![Parking options](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/Parking-Options.png)
-
-![Blind-spot options](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/Blind-Spot-Options.png)
+This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations. See [LICENSE](LICENSE), [NOTICE-WHEELBRIDGE.md](NOTICE-WHEELBRIDGE.md) and the additional notices bundled with the source.
