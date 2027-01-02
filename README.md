@@ -1,6 +1,6 @@
 # DriVIng - Realistic Vehicle Control
 
-![DriVIng logo](logo.png)
+![DriVIng logo](https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/84919cacd2183a6e8079133160ba311fe45a0820/logo.png)
 
 **Protocol: Burnout is now DriVIng.** Version 1.0 introduces our new identity, revised vehicle controls and expanded driving assists.
 
