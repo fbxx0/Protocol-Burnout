@@ -6,6 +6,18 @@
 
 [Download the public release](https://github.com/fbxx0/DriVIng-Realistic-Vehicle-Control/releases/latest) · [Support development](https://buymeacoffee.com/fbxx)
 
+## New in 1.1
+
+- **Experimental Eaton Fuller 13/18-speed gearboxes**, with range/splitter controls and dedicated HUD gear labels.
+- **Wheel/device detection test** and broader Logitech, Thrustmaster, MOZA and Fanatec identification, plus improved DirectInput/FFB fallback.
+- Automatic native-hook compatibility checks, revised retarder controls and low-speed operation, steering-column adjustment, lighting/HUD fixes and an Author page for bug/device reports.
+
+[Full changelog and downloads](https://github.com/fbxx0/DriVIng-Realistic-Vehicle-Control/releases/tag/1.1)
+
+### Eaton Fuller and retarder — gameplay preview
+
+https://github.com/user-attachments/assets/cdfdfdb0-be0d-4d14-ac70-e8647af5c894
+
 ## Reworked force feedback
 
 **A new steering feel is at the heart of DriVIng 1.0.** Revised steering resistance, self-alignment, countersteer and throttle-load feedback make changes in speed, drivetrain load and grip easier to feel. Tune overall strength, Gain, FX, damping, natural friction, ABS feedback and kerb/pothole impacts.
@@ -93,3 +105,4 @@ The public edition hides Developer pages and their search results. The latest ap
 GPL-3.0-or-later. Download the matching **DriVIng-1.0-source.zip** release asset for the corresponding complete source, frozen defaults and build instructions. GitHub’s automatically generated Source code archives contain only this presentation repository.
 
 This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations. See [LICENSE](LICENSE), [NOTICE-WHEELBRIDGE.md](NOTICE-WHEELBRIDGE.md) and the additional notices bundled with the source.
+
