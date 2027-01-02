@@ -1,34 +1,30 @@
-# DriVIng - Realistic Vehicle Control 1.0
+# DriVIng 1.1 — Realistic Vehicle Control
 
-**Protocol: Burnout is now DriVIng.** The DLL keeps the compatible filename ProtocolBurnout.dll.
+- **Experimental Eaton Fuller 13- and 18-speed transmissions:** range and splitter controls, configurable L/H shift activation and dedicated HUD gear labels. This option is experimental and may require vehicle-specific adjustment.
+- **Wheel / device detection test:** identify an input source by moving a wheel or axis, pressing a pedal, button or POV. Read the device identity and reported FFB support, then assign its controls without restarting. The test itself does not change assignments.
+- **Broader Logitech, Thrustmaster, MOZA and Fanatec detection:** expanded USB identity/mode catalog and improved input-only fallback. Standard DirectInput support remains available for devices outside the catalog.
+- **FFB compatibility improvements:** retain constant-force support when a driver refuses condition or periodic effects; attempt shared input access if exclusive FFB access is refused.
+- **Automatic native-hook compatibility checks:** recognise audited variants, retry compatibility checks after changes, and display status with an optional native-only policy.
+- **Updated simulated truck retarder:** hold/toggle activation, dedicated Off/Weak/Medium/Strong assignments, a HUD indicator and improved low-speed operation. It imitates retardation through wheel braking.
+- **Steering-column adjustment:** height, reach and tilt for supported vehicle skeletons, with cockpit character hiding while a custom column position is active.
+- **Lighting and HUD fixes:** indicator recovery after leaving the menu, improved neon availability/status, and N/R indication when selecting neutral or reverse with automatic paddles.
+- **Author page:** links to the project and GitHub Issues for bug/device reports, plus diagnostic report export.
+- Release defaults refreshed from the latest saved driving/FFB/clutch calibration. Existing user settings and bindings remain authoritative.
 
-- Added a configurable proximity radar (2–7 m), smooth hiding when clear, transparency and size controls.
-- Expanded parking and blind-spot assistance with sensitivity adjustment and connected-trailer awareness.
-- Redesigned HUD, optional engine/handbrake/neon indicators and synchronised rev-limiter warnings.
-- New branding, upright interface, category icons, fixed layout, scrollbars, tab counters and a five-axis driving diagram.
-- Vehicle-specific Default/Custom handling is independent of Eco/Normal/Sport gearbox mode.
-- Revised FFB resistance, self-alignment and throttle-load response; public controls include ABS feedback and kerbs/potholes.
-- Improved manual clutch operation and rev-matched clutchless shifting; revised automatic policies and kickdown.
-- Added truck retarder simulation with hold-only activation, five stages, strength and independent decrease/increase controller bindings.
-- Native first-person/FOV controls and separately configurable left/right/rear look controls with live angle preview.
-- Expanded traffic controls, aircraft axes/buttons and independently assigned rudder pedals.
-- English, German, Polish, Italian, Spanish and Czech; named presets and selective import/export.
-- New-option dots disappear after the first actual use/change in public builds. Developer pages/search results are absent from this edition.
-- Latest saved maintainer calibration frozen as release defaults, without private devices, bindings or per-vehicle camera/mirror profiles. Existing saved settings take precedence.
-
-[Illustrated overview and installation](README.md)
+Device identification does not certify full hardware compatibility. Force feedback requires a working compatible Windows driver. Experimental options and other launcher/hardware combinations still require live validation.
 
 ---
 
-# Protocol: Burnout 0.9
+# DriVIng 1.0
 
-- Redesigned interface and HUD with reorganized categories and improved day/night readability.
-- Added parking sensors with visual and audible warnings, plus a silent blind-spot monitor.
-- Improved automatic transmission creep and low-speed control.
-- Added five-level driving adjustments, a profile diagram and a persistent Custom profile.
-- Added selective settings import/export, including camera and mirror profiles.
-- Added live pedal, steering and controller-button monitoring.
-- Added optional reverse mirror tilt and default mirror adjustments for unconfigured vehicles.
-- Added an option to hide the driver in cockpit view.
-- Improved engine start/stop handling and HUD power-state behavior.
-- Added custom HUD/menu positioning and configurable rev-limit warnings.
+- New DriVIng branding and a reorganised, upright interface with fixed layout, scrollbars, tab counters and configurable menu placement.
+- Yellow dots identify newly introduced options independently of changed values; public dots clear after one actual use/change.
+- FFB offers eight focused controls with calibrated defaults.
+- Updated manual clutch-pressure control and first-gear idle take-up; H-pattern selections beyond the installed gear count show a dash.
+- Eco / Normal / Sport gearbox policies separated from vehicle handling profiles; automatic profile selection and per-vehicle Custom handling remain available.
+- Simulated truck retarder: hold activation, stages 1–5, strength and independent decrease/increase bindings.
+- Expanded HUD, native camera/look controls, proximity radar, traffic options, aircraft controls and selective preset transfer.
+- Default driving/FFB/clutch parameters frozen from the latest approved calibration. Existing user overrides and hardware assignments are preserved on update.
+
+This package is prepared for manual installation.
+

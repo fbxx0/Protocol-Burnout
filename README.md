@@ -80,7 +80,7 @@ A new logo, clearer navigation and a five-axis driving diagram. Vehicle-specific
 - Named preset slots and selective settings import/export, allowing controller bindings to be excluded.
 - Yellow dots mark new options and disappear after the first actual use/change in the public edition.
 
-*Images are UI illustrations, not in-game captures. Developer-only tuning is excluded from the public menu.*
+*Images are UI illustrations, not in-game captures.*
 
 ## Install or update
 
@@ -98,11 +98,12 @@ Arrows / D-pad navigate; Left/Right adjust; Enter/A confirms; Esc/B returns; Tab
 
 Windows x64, audited game build 1.0.2.1, with a compatible in-process DLL loader. Tequila/Vodka were used during development; compatibility with every launcher or device is not claimed. MOZA AB6/AB9-specific aircraft validation remains pending; no tested SDK integration is claimed.
 
-The public edition hides Developer pages and their search results. The latest approved driving, FFB and clutch calibration becomes the release default; explicit existing settings still win. Personal hardware identifiers, calibration, bindings and per-vehicle camera/mirror profiles are not distributed. See the release package’s VALIDATION.md for tests and limitations. The newly compiled public binary has not received a new live driving test.
+The latest approved driving, FFB and clutch calibration becomes the release default; explicit existing settings still win. Personal hardware identifiers, calibration, bindings and per-vehicle camera/mirror profiles are not distributed. See the release package’s VALIDATION.md for tests and limitations. The newly compiled public binary has not received a new live driving test.
 
 ## Source and credits
 
 GPL-3.0-or-later. Download the matching **DriVIng-1.0-source.zip** release asset for the corresponding complete source, frozen defaults and build instructions. GitHub’s automatically generated Source code archives contain only this presentation repository.
 
 This modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**. Thank you to both authors for the foundations. See [LICENSE](LICENSE), [NOTICE-WHEELBRIDGE.md](NOTICE-WHEELBRIDGE.md) and the additional notices bundled with the source.
+
 
