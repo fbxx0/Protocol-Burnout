@@ -8,25 +8,31 @@
 
 ## Vehicle radar
 
-![Vehicle radar](radar.png)
+<img src="https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/radar.png" alt="Vehicle radar" width="300">
 
 A compact view of nearby vehicles, with your vehicle highlighted and proximity colours for surrounding traffic. Choose a detection range from 2 to 7 metres, adjust size, position and transparency, and let the radar fade away when the area is clear.
 
 ## Parking assistance
 
-![Parking assistance](parking-sensors.png)
+<img src="https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/parking-sensors.png" alt="Parking assistance" width="600">
 
 Distance warnings around the HUD help with close manoeuvres. This preview shows a red warning at the front and left side. Detection sensitivity and parking sound are adjustable.
 
 ## Blind-spot monitoring
 
-![Blind-spot monitoring](blind-spot.png)
+<img src="https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/blind-spot.png" alt="Blind-spot monitoring" width="360">
 
 A subtle warning glow at the screen corners alerts you to nearby traffic beside your vehicle. Adjust sensitivity and choose the warning placement. Parking sensors, radar and blind-spot detection treat a connected trailer as part of your vehicle.
 
 ## Digital HUD
 
-![Digital HUD](hud.png)
+**Day mode**
+
+<img src="https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/hud-day.png" alt="Day-mode HUD" width="600">
+
+**Night mode**
+
+<img src="https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/hud.png" alt="Night-mode HUD" width="600">
 
 A clearer day/night display with speed, gear and optional indicators for lights, engine condition, parking brake and neon lights. Adjust its appearance and position independently of the menu. Rev-limiter gear flashing and frame warning can be synchronised.
 
